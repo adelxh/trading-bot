@@ -1,0 +1,9 @@
+﻿Time,Action,Ticker,Shares,Price,Total,Type,Buy Reason,Sell Reason,Trade P&L
+2026-07-09 13:48:39,SELL,XIU.TO,381,$52.51,"$20,006.31",👤 Manual,–,manual,$+41.91
+2026-07-09 11:34:24,BUY,XIU.TO,381,$52.40,"$19,964.40",🤖 Auto,Reversal: RSI bouncing off 28 → 56 + Price back above EMA9 after 2-bar dip | ML 54% + Double Bottom,–,$+nan
+2026-04-08 12:27:12,SELL,SPY,29,$675.03,"$19,575.87",🤖 Auto,–,signal,$-1.16
+2026-04-08 12:26:41,BUY,SPY,29,$675.08,"$19,577.18",🤖 Auto,–,–,$+nan
+2026-04-08 12:25:39,SELL,SPY,29,$674.86,"$19,570.94",🤖 Auto,–,signal,$-0.29
+2026-04-08 12:24:05,BUY,SPY,29,$674.87,"$19,571.23",🤖 Auto,–,–,$+nan
+2026-04-08 12:05:26,SELL,SPY,29,$675.43,"$19,587.47",👤 Manual,–,manual,$+51.04
+2026-04-08 10:42:47,BUY,SPY,29,$673.67,"$19,536.43",🤖 Auto,–,–,$+nan
